@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>eCentric Affiliate Partner – eCentric</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center h-16">
+            <div class="flex-shrink-0 font-bold text-2xl text-blue-600">
+                eCentric
+            </div>
+            <nav class="hidden md:flex space-x-8 font-semibold text-gray-600">
+                <a href="#" class="hover:text-blue-600">Home</a>
+                <a href="#" class="hover:text-blue-600">About Us</a>
+                <a href="#" class="hover:text-blue-600">Services</a>
+                <a href="#" class="text-blue-600">TAP</a>
+                <a href="#" class="hover:text-blue-600">Jobs</a>
+                <a href="#" class="hover:text-blue-600">Contact us</a>
+            </nav>
+            <div>
+                <a href="#contact" class="bg-blue-600 text-white px-5 py-2 rounded-full font-bold hover:bg-blue-700 transition">Đăng ký ngay</a>
+            </div>
+        </div>
+    </header>
+
+    <section class="relative bg-gray-900 text-white py-32 text-center">
+        <div class="absolute inset-0 opacity-40 bg-cover bg-center" style="background-image: url('https://via.placeholder.com/1920x1080?text=Background+Video/Image');"></div>
+        <div class="relative max-w-4xl mx-auto px-4 z-10">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-6">Hãy cùng chúng tôi trở thành<br><span class="text-blue-500">NHÀ BÁN HÀNG ĐẦU TIÊN</span></h1>
+            <p class="text-lg md:text-xl mb-10 text-gray-300">Chúng tôi luôn tiên phong trong các giải pháp để khiến Thương Mại Điện Tử luôn mới, nhưng dễ tiếp cận với khách hàng.</p>
+            <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white px-8 py-4 rounded-full font-bold text-lg transition">Đăng ký ngay</a>
+            <p class="mt-8 text-sm text-gray-400"><i class="fas fa-chevron-down animate-bounce block text-2xl mt-2"></i>Kéo xuống để tìm hiểu thêm</p>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900">Hãy cùng eCentric Tối ưu hiệu quả đầu tư</h2>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">eCentric TAP giúp nhãn hàng kết nối với Massive Creator trên Tiktok, tối ưu hiệu quả đầu tư so với các hình thức Affiliate truyền thống.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center mb-16">
+                <div class="p-6 bg-blue-50 rounded-2xl">
+                    <h3 class="text-4xl font-bold text-blue-600">70%</h3>
+                    <p class="mt-2 font-semibold">Cải thiện ROI</p>
+                </div>
+                <div class="p-6 bg-blue-50 rounded-2xl">
+                    <h3 class="text-4xl font-bold text-blue-600">79%</h3>
+                    <p class="mt-2 font-semibold">Tối ưu CPM</p>
+                </div>
+                <div class="p-6 bg-blue-50 rounded-2xl">
+                    <h3 class="text-4xl font-bold text-blue-600">95%</h3>
+                    <p class="mt-2 font-semibold">Tăng số lượng Content</p>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-center border-t pt-16">
+                <div>
+                    <h3 class="text-4xl font-bold text-gray-900">2,000+</h3>
+                    <p class="mt-2 text-gray-500">Nhà sáng tạo nội dung ở tất cả các ngành hàng trên Tiktok Shop</p>
+                </div>
+                <div>
+                    <h3 class="text-4xl font-bold text-gray-900">20K+</h3>
+                    <p class="mt-2 text-gray-500">Nội dung đã thực hiện cho hơn 50+ nhãn hàng</p>
+                </div>
+                <div>
+                    <h3 class="text-4xl font-bold text-gray-900">50M+</h3>
+                    <p class="mt-2 text-gray-500">Lượt views mang lại cho khách hàng chỉ trong 2 tháng</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Chiến dịch chúng tôi đã thực hiện</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <img src="https://via.placeholder.com/600x400?text=Vao+Bep+Cung+E2E" alt="Vào bếp cùng E2E" class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Vào Bếp Cùng E2E</h3>
+                        <p class="text-gray-600 mb-6">Dầu Ăn Tường An ở trong căn bếp của mọi gia đình. Các chiến dịch: Đưa Tết Về Nhà, Cooking Challenge, Unboxing hộp quà Tết.</p>
+                        <div class="flex justify-between text-center border-t pt-4">
+                            <div><p class="text-xl font-bold">1,200+</p><p class="text-sm text-gray-500">Nhà sáng tạo</p></div>
+                            <div><p class="text-xl font-bold">3,000+</p><p class="text-sm text-gray-500">Nội dung</p></div>
+                            <div><p class="text-xl font-bold">5,000+</p><p class="text-sm text-gray-500">Đơn hàng</p></div>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg overflow-hidden">
+                    <img src="https://via.placeholder.com/600x400?text=Nuoc+Mam+Tin" alt="Nước mắm Tĩn" class="w-full h-64 object-cover">
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-2">Nước mắm Tĩn chính hãng</h3>
+                        <p class="text-gray-600 mb-6">Công Thức 300 Năm - Đưa Mắm Truyền Thống trở lại bàn ăn của người Việt.</p>
+                        <div class="flex justify-between text-center border-t pt-4">
+                            <div><p class="text-xl font-bold">500+</p><p class="text-sm text-gray-500">Nhà sáng tạo</p></div>
+                            <div><p class="text-xl font-bold">12K+</p><p class="text-sm text-gray-500">Nội dung</p></div>
+                            <div><p class="text-xl font-bold">18M+</p><p class="text-sm text-gray-500">Lượt view</p></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Khách hàng nói gì về chúng tôi</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="p-6 bg-gray-50 rounded-xl shadow">
+                    <p class="text-gray-600 mb-4 text-sm">"eCentric TAP hợp tác chuyên nghiệp, hỗ trợ tận tình và đáp ứng tốt kỳ vọng. Làng Chài Xưa mong muốn hợp tác lâu dài."</p>
+                    <p class="font-bold text-gray-900">Anh Vũ Nguyễn</p>
+                    <p class="text-xs text-blue-600">Làng Chài Xưa</p>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-xl shadow">
+                    <p class="text-gray-600 mb-4 text-sm">"Hỗ trợ Brand nhanh chóng, kịp thời đưa ra giải pháp sáng tạo để triển khai các dự án Affiliate trên Tiktok."</p>
+                    <p class="font-bold text-gray-900">Anh Hữu Đạt</p>
+                    <p class="text-xs text-blue-600">E2E - Giải Trí và Mua Sắm</p>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-xl shadow">
+                    <p class="text-gray-600 mb-4 text-sm">"Cung cấp dịch vụ phù hợp với mục tiêu của doanh nghiệp."</p>
+                    <p class="font-bold text-gray-900">Mike Phan</p>
+                    <p class="text-xs text-blue-600">Unilever Food Solutions</p>
+                </div>
+                <div class="p-6 bg-gray-50 rounded-xl shadow">
+                    <p class="text-gray-600 mb-4 text-sm">"Đội ngũ nhân sự chuyên môn cao, giải quyết được nhiều thắc mắc của khách hàng. Hi vọng hợp tác cho các dự án tới."</p>
+                    <p class="font-bold text-gray-900">Wilson</p>
+                    <p class="text-xs text-blue-600">Khách hàng đối tác</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Những câu hỏi thường gặp</h2>
+            <div class="space-y-6">
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h4 class="font-bold text-lg mb-2 text-gray-900">Chi phí hợp tác với eCentric TAP như thế nào?</h4>
+                    <p class="text-gray-600">eCentric vận hành với các Creators vừa và nhỏ trên Tiktok Shop, nên về hoa hồng, Nhãn hàng phải cài mức cao hơn Open Plan. eCentric sẽ hỗ trợ nhãn hàng số lượng Creator nhất định trong giai đoạn trải nghiệm với giá ưu đãi.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h4 class="font-bold text-lg mb-2 text-gray-900">Nhãn hàng sẽ nhận được gì?</h4>
+                    <p class="text-gray-600">Cung cấp toàn bộ Ads code Videos từ sản phẩm do nhãn hàng gửi đến Creators. Nhãn hàng sở hữu toàn bộ Videos này để chạy quảng cáo.</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <h4 class="font-bold text-lg mb-2 text-gray-900">eCentric TAP có mặt trên nền tảng nào?</h4>
+                    <p class="text-gray-600">Vận hành trên tất cả các nền tảng thương mại điện tử tại Việt Nam.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="py-20 bg-blue-600 text-white">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-2 gap-12">
+            <div>
+                <h2 class="text-3xl font-bold mb-6">Đăng ký và nhận quà ngay</h2>
+                <p class="mb-6">Để lại thông tin đăng ký trở thành đối tác eCentric và nhận miễn phí Báo cáo Tổng quan ngành Thương mại Điện tử 2024.</p>
+                <div class="mt-8 space-y-4">
+                    <p><i class="fas fa-phone mr-3"></i>(+84) 975 218 898</p>
+                    <p><i class="fas fa-envelope mr-3"></i>contact@ecentric.vn</p>
+                    <p><i class="fas fa-map-marker-alt mr-3"></i>89 Phan Đình Phùng, Phường 17, Phú Nhuận, HCM</p>
+                </div>
+            </div>
+            <div class="bg-white p-8 rounded-2xl text-gray-800">
+                <h3 class="text-2xl font-bold mb-4">Nhãn hàng muốn đẩy mạnh Affiliate với chi phí hợp lí?</h3>
+                <p class="text-gray-500 mb-6">Hãy liên hệ ngay, chúng tôi sẽ phản hồi trong vòng 24H.</p>
+                <form>
+                    <input type="text" placeholder="Họ và tên" class="w-full mb-4 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <input type="email" placeholder="Email liên hệ" class="w-full mb-4 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <input type="text" placeholder="Tên Công ty / Nhãn hàng" class="w-full mb-4 px-4 py-3 border rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <button type="submit" class="w-full bg-blue-600 text-white font-bold py-3 rounded-lg hover:bg-blue-700 transition">GỬI THÔNG TIN</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-gray-400 py-8 text-center">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center">
+            <p>&copy; 2026 eCentric. All Rights Reserved.</p>
+            <div class="flex space-x-6 mt-4 md:mt-0">
+                <a href="#" class="hover:text-white">Privacy Policy</a>
+                <a href="#" class="hover:text-white"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="hover:text-white"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
